@@ -253,3 +253,6 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 .loc .cta{margin-top:6px}
 
 .side.wide{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+
+/* prevent sideways scroll from off-screen reveal animations */
+html,body{overflow-x:clip}
