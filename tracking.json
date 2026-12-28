@@ -1,0 +1,29 @@
+{
+  "_note": "Sample data for the demo. To add or update a real parcel, add an entry keyed by the AWB number. stage: 0 Booked, 1 Picked up, 2 At NSL hub, 3 In transit, 4 Out for delivery, 5 Delivered.",
+  "NSL100001": {
+    "demo": true, "to": "Dallas, USA", "from": "Guntur, India", "service": "International parcel", "eta": "2027-01-08",
+    "events": [
+      {"stage": 0, "time": "2026-12-26 10:15", "place": "Guntur", "text": "Booking confirmed"},
+      {"stage": 1, "time": "2026-12-26 16:40", "place": "Pulladigunta, Guntur", "text": "Parcel picked up from sender"},
+      {"stage": 2, "time": "2026-12-27 11:05", "place": "NSL hub, Guntur", "text": "Packed and checked at NSL hub"},
+      {"stage": 3, "time": "2026-12-28 06:30", "place": "Hyderabad", "text": "Dispatched to the international airport"}
+    ]
+  },
+  "NSL100002": {
+    "demo": true, "to": "London, UK", "from": "Guntur, India", "service": "International parcel", "eta": "2026-12-24",
+    "events": [
+      {"stage": 0, "time": "2026-12-15 09:20", "place": "Guntur", "text": "Booking confirmed"},
+      {"stage": 1, "time": "2026-12-15 15:10", "place": "Guntur", "text": "Parcel picked up from sender"},
+      {"stage": 2, "time": "2026-12-16 10:00", "place": "NSL hub, Guntur", "text": "Packed and checked at NSL hub"},
+      {"stage": 3, "time": "2026-12-18 22:45", "place": "Hyderabad", "text": "Departed India"},
+      {"stage": 4, "time": "2026-12-23 08:30", "place": "London", "text": "Out for delivery"},
+      {"stage": 5, "time": "2026-12-23 14:12", "place": "London", "text": "Delivered. Received by recipient"}
+    ]
+  },
+  "NSL100003": {
+    "demo": true, "to": "Sydney, Australia", "from": "Guntur, India", "service": "Foods abroad", "eta": "2027-01-10",
+    "events": [
+      {"stage": 0, "time": "2026-12-28 12:00", "place": "Guntur", "text": "Booking confirmed. Pickup being arranged"}
+    ]
+  }
+}
